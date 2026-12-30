@@ -1,8 +1,8 @@
 # Pneumonia Image Classification (CSC-342 Final Project, TL-01)
 
-**Student:** Areeha  
-**Registration number:** [FILL]  
-**Live app:** [FILL]
+**Student:** Angelica Anwar
+**Registration number:** 15312
+**Live app:** 
 
 Educational demonstration only, not a clinical diagnostic system.
 
