@@ -1,0 +1,58 @@
+{
+  "split": {
+    "train": {
+      "normal": 1113,
+      "pneumonia": 2927
+    },
+    "val": {
+      "normal": 234,
+      "pneumonia": 637
+    },
+    "test": {
+      "normal": 232,
+      "pneumonia": 681
+    }
+  },
+  "models": {
+    "cnn_no_aug": {
+      "train_seconds": 162,
+      "epochs": 9,
+      "best_val_loss": 0.6884908676147461,
+      "test_loss": 0.683994472026825,
+      "accuracy": 0.6955093099671413,
+      "precision": 0.9855421686746988,
+      "recall": 0.6005873715124816,
+      "f1": 0.7463503649635036
+    },
+    "cnn": {
+      "train_seconds": 205,
+      "epochs": 10,
+      "best_val_loss": 0.393614798784256,
+      "test_loss": 0.37443915009498596,
+      "accuracy": 0.8291347207009858,
+      "precision": 0.8888888888888888,
+      "recall": 0.8810572687224669,
+      "f1": 0.8849557522123894
+    },
+    "frozen": {
+      "train_seconds": 160,
+      "epochs": 15,
+      "best_val_loss": 0.1422557830810547,
+      "test_loss": 0.1372564136981964,
+      "accuracy": 0.9550930996714129,
+      "precision": 0.9651162790697675,
+      "recall": 0.9750367107195301,
+      "f1": 0.9700511322132944
+    },
+    "fine_tuned": {
+      "train_seconds": 117,
+      "epochs": 8,
+      "best_val_loss": 0.15607324242591858,
+      "test_loss": 0.159323588013649,
+      "accuracy": 0.9583789704271632,
+      "precision": 0.9707174231332357,
+      "recall": 0.973568281938326,
+      "f1": 0.9721407624633431
+    }
+  }
+}

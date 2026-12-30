@@ -1,0 +1,4 @@
+Chest X-Ray Images (Pneumonia)
+https://www.kaggle.com/datasets/paultimothymooney/chest-xray-pneumonia
+Original: Kermany et al., Mendeley Data, doi:10.17632/rscbjbr9sj.2
+Patient-level 70/15/15 split: {'train': {'normal': 1113, 'pneumonia': 2927}, 'val': {'normal': 234, 'pneumonia': 637}, 'test': {'normal': 232, 'pneumonia': 681}}
