@@ -4,7 +4,7 @@
 
 **Registration number:** 15312
 
-**Live app:** 
+**Live app:** https://csc342-project-15312-pneumoniaclassification-cdhlqu8spmgjkaycw.streamlit.app/
 
 Educational demonstration only, not a clinical diagnostic system.
 
